@@ -1,17 +1,4 @@
-"""
-Phase 2 extension: ONLINE LEARNING (2 scope points).
 
-Simulation: the training set is split into a "base" chunk (data we have at the start) and
-several "new" chunks that arrive over time. After each arrival we measure performance on the
-SAME fixed test set.
-
-Three strategies are compared:
-  static  : train once on the base chunk, never update          (lower reference)
-  online  : update the existing model with ONLY the new chunk    (SGD partial_fit)
-  batch   : retrain from scratch on ALL data seen so far         (upper reference, costs more)
-
-Results are averaged over several random chunk orderings to reduce noise (small dataset).
-"""
 import numpy as np
 import pandas as pd
 import matplotlib

@@ -1,17 +1,4 @@
-"""
-Phase 2 extension: STACKING (1 scope point).
 
-Base models: your Phase 1 Gradient Boosting, your from-scratch Random Forest, plus Logistic Regression.
-Meta model: a Logistic Regression that learns how to combine the base models' probabilities.
-
-How stacking avoids cheating: the meta model must be trained on predictions the base models made on
-data they did NOT train on. So we build "out-of-fold" (OOF) predictions with K-fold cross-validation:
-each training row gets a prediction from a base model that never saw that row.
-Then the base models are refit on ALL training data to predict the test set.
-
-Compared against: each base model alone, and a plain average of the three (no learning).
-Averaged over several splits because the test set is small.
-"""
 import numpy as np
 import pandas as pd
 from sklearn.linear_model import LogisticRegression

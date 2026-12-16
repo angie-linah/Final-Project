@@ -1,19 +1,4 @@
-"""
-Online learning, take 2: two scenarios.
 
-The first experiment (online_learning.py: 30% base, random arrival order) showed no gain, because
-a linear model had already learned what it could from the base data and more random data did not help
-even a full retrain. Here we test the two situations where online updating SHOULD matter:
-
-  small_base : only 10% of the training data at the start, 10 chunks arrive (lots of room to learn)
-  age_drift  : students arrive in order of AGE (youngest first). The base chunk contains only the
-               youngest students; older cohorts arrive later. Older students fail more often, so a model
-               that never updates is trained on a different population than it is tested on.
-               The TEST set is a random sample of all ages, i.e. what we will meet in deployment.
-
-Strategies: static (never updated), online (partial_fit on each new chunk only),
-batch (retrain from scratch on everything seen so far).
-"""
 import numpy as np
 import pandas as pd
 import matplotlib

@@ -1,4 +1,4 @@
-"""Baseline: Phase 1 models on the FULL dataset. Every Phase 2 extension is compared to these numbers."""
+
 import numpy as np
 import pandas as pd
 from sklearn.dummy import DummyClassifier
