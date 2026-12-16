@@ -112,7 +112,7 @@ def preprocess_data(df):
     """
     df = df.copy()
 
-    # 1. Target (computed before grades are dropped)
+    # 1. Target 
     target = (df["G3"] < 10).astype(int)
 
     # 2. Drop grade columns to avoid leakage
