@@ -4,6 +4,7 @@ import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from typing import Any, cast
 from sklearn.linear_model import SGDClassifier
 from sklearn.metrics import f1_score, roc_auc_score
 from sklearn.utils.class_weight import compute_class_weight
@@ -21,7 +22,8 @@ def new_model(seed, y_ref):
     """y_ref = labels of the BASE chunk only: class weights are estimated from data we already have
     (partial_fit does not accept class_weight='balanced', so we compute the weights ourselves)."""
     w = compute_class_weight("balanced", classes=np.array([0, 1]), y=y_ref)
-    return SGDClassifier(loss="log_loss", alpha=1e-3, class_weight={0: w[0], 1: w[1]}, random_state=seed)
+    weights = {0: float(w[0]), 1: float(w[1])}
+    return SGDClassifier(loss="log_loss", alpha=1e-3, class_weight=cast(Any, weights), random_state=seed)
 
 
 def fit_online(model, X, y, passes=PASSES):
