@@ -92,3 +92,5 @@ While we expect thoughtful engagement for the reflection portion of the project 
 <ins>**Extra Credit**</ins> 
 
 While we set a high bar for full credit on the final project, we do not wish the standard for such to be unreasonable. In addition, there is occasionally a student or group that decides to go above and beyond in one or more ways on a project. Thus, we wish to leave some room to acknowledge such efforts (while still allowing other solid projects to achieve full or high marks). Thus, we reserve the right to give 4.5 out of 4 in one of the several categories that went significantly beyond our expectations in one or more ways. Most projects will not receive any extra credit. Further, we wish to highlight that this is **not** the most efficient way to improve your grade. Thus, we strongly discourage students from letting the pursuit of extra credit on one rubric item get in the way of completing other rubric items (as this is likely to negatively impact your overall score).  
+
+testing
